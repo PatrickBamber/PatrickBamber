@@ -4,7 +4,7 @@
 
 I build open-source infrastructure for running AI locally and for keeping AI agents inside clear security boundaries. I work in public through open-source tools, hackathons and demos.
 
-Based in Wakefield, UK. Member of the British Computer Society (MBCS).
+Based in the UK. Member of the British Computer Society (MBCS).
 
 ## Projects
 
