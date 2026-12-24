@@ -16,9 +16,9 @@ Based in the UK. Member of the British Computer Society (MBCS).
 
 ### NOCALine (coming soon)
 
-**In plain terms:** a desktop app, based on [NVIDIA NOCA](https://github.com/NVIDIA/NOCA), for working with the windows and screens on your computer by voice or by typing. You choose an application window or a whole monitor, then say or type what you want done. A dry-run mode shows the planned action without clicking or typing anything.
+**In plain terms:** a voice assistant for your computer, based on [NVIDIA NOCA](https://github.com/NVIDIA/NOCA). You say or type what you want, like opening an app, pausing a video or asking about what's on screen, and it does it on your PC. It runs on your own hardware, works from a phone or tablet as well as the desktop, and stops the moment you move the mouse or type.
 
-**Technical:** a desktop interface based on [NVIDIA NOCA](https://github.com/NVIDIA/NOCA), for targeting an application window or a monitor. It lists open application windows and the connected monitors, and offers a dry-run mode that plans an action without sending input, alongside a live mode. It can use Windows accessibility information to include a window's buttons and text fields, and it supports spoken instructions and spoken replies. NOCALine is still in development and isn't public yet, so there's no repository link for it here.
+**Technical:** a computer-use agent built on [NVIDIA NOCA](https://github.com/NVIDIA/NOCA), with a patched Windows controller and a local vision-language model served by vLLM. It decides each step from a screenshot plus Windows accessibility information, tries shortcuts and an app's own controls before falling back to clicking, and can open apps by name, control media and run several tasks at once. Risky actions ask for confirmation, a person taking over the mouse or keyboard stops the task, and you can bring your own key for the planning and main models. The web interface supports voice in and out and is built for phones, foldables, tablets and desktop. Model choices are benchmarked on a fixed set of test screens. NOCALine is still in development and isn't public yet, so there's no repository link for it here.
 
 ## Hackathons
 
