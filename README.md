@@ -34,4 +34,24 @@ I regularly enter AI hackathons. These are my submissions.
 
 - Portfolio: [Claude portfolio](https://claude.ai/artifact/JreKLRyUGdiJi1EUWjuYQc)
 - X: [@WhatsABamber](https://x.com/WhatsABamber)
-- YouTube: [@PatrickBamber](https://www.youtube.com/@PatrickBamber)
+- YouTube: [Patrick Bamber](https://www.youtube.com/channel/UCvMtKLL8Yd5t1kxeEyxPrgw)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
